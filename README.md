@@ -1,5 +1,5 @@
 # LiquidGL
-https://img.shields.io/badge/build-experimental
+https://img.shields.io/badge/build-experimental-
 brightgreen?style=for-the-badge
 
 
